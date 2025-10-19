@@ -4,8 +4,20 @@
 
 public enum ManagedTaskStatus
 {
-}
+    Pending,
+    InProgress,
+    completed,
+    canceled
 
+}
+public enum Priority 
+{
+    Low,
+    Medium,
+    High,
+    Critical
+
+}
 public enum ErrorCode
 {
     Success,

@@ -11,7 +11,7 @@ builder.Services.AddLogging();
 
 builder.Services.AddServices();
 builder.Services.AddRepositories();
-
+builder.Services.AddScoped<LoggingFilter>();
 var app = builder.Build();
 
 app.MapEndpoints();
